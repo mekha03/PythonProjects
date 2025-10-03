@@ -17,7 +17,7 @@ while guessed_number != right_number:
 
     print("\nYour guess is not correct.\nGive it another shot.")
 
-    if (guessed_number < 1) or (guessed_number > 5):
+    if (guessed_number < low) or (guessed_number > high):
         print("Invalid guess. Please enter a number between 1 and 5.\n")
     elif guessed_number > right_number:
         print("Choose a lower number.\n")
@@ -28,5 +28,5 @@ while guessed_number != right_number:
     guessed_number = int(input("Enter guess number again:"))
 
 print("\nCorrect guess.\n")
-print(f"Your final score is: {score} \n The lower the better!\n")
+print(f"Your final score is: {score} \nThe lower the better!\n")
 print("You won. Thank you for playing.")
